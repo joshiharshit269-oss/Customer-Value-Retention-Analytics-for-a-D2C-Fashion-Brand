@@ -215,13 +215,3 @@ Performed SQL analysis to uncover:
 This project is intended for educational and portfolio purposes.
 
 ---
-
-## :man_technologist: Author
-
-**Ayush Bansal**
-
-📧 ayushbansal.1611@gmail.com
-
-🔗 LinkedIn: *(Add your LinkedIn URL)*
-
-💻 GitHub: *(Add your GitHub URL)*
